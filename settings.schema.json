@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "title": "Page URL to embed",
+      "description": "e.g. https://dash.example.com/board or http://192.168.1.10:3000. IMPORTANT: the page's host must be in this widget's manifest `permissions` (edit manifest.json \u2014 the default only allows *.example.com).",
+      "format": "uri"
+    },
+    "label": {
+      "type": "string",
+      "title": "Widget label",
+      "default": "Web Embed"
+    },
+    "zoom": {
+      "type": "number",
+      "title": "Zoom level (1.0 = 100%)",
+      "minimum": 0.25,
+      "maximum": 3.0,
+      "default": 1.0
+    }
+  },
+  "required": [
+    "url"
+  ]
+}

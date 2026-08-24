@@ -1,0 +1,16 @@
+{
+  "id": "io.lifestuff.samples.iframe",
+  "name": "Web Embed",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "sizes": [
+    "medium",
+    "large"
+  ],
+  "permissions": [
+    "network:*.example.com",
+    "storage:64KB"
+  ],
+  "refresh_interval_seconds": 300,
+  "settings_schema": "settings.schema.json"
+}
